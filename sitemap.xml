@@ -1,15 +1,33 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://torrent.github.io/</loc>
   </url>
+
   <url>
     <loc>https://torrent.github.io/neogamma/</loc>
   </url>
+
   <url>
     <loc>https://torrent.github.io/neogamma/readme.html</loc>
   </url>
+
   <url>
     <loc>https://torrent.github.io/neogamma/profile.html</loc>
   </url>
+
+  <url>
+    <loc>https://torrent.github.io/helpme.html</loc>
+  </url>
+
+  <url>
+    <loc>https://torrent.github.io/sitemap.xml</loc>
+  </url>
+
+  <url>
+    <loc>https://torrent.github.io/robots.txt</loc>
+  </url>
+
 </urlset>
